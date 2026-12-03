@@ -1,0 +1,10 @@
+# Runtime dependencies (Python 3.11 or 3.12)
+streamlit>=1.40.0
+google-genai>=1.0.0
+chromadb>=1.0.0,<2.0.0
+pypdf>=5.0.0
+python-dotenv>=1.0.0
+
+# Only if ChromaDB complains about an old SQLite version on your host
+# (see README > Troubleshooting), uncomment:
+# pysqlite3-binary>=0.5.2; sys_platform == "linux"
