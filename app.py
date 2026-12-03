@@ -45,35 +45,40 @@ EXAMPLE_QUESTIONS = [
 
 CUSTOM_CSS = """
 <style>
-@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap');
-html, body, .stApp, [class*="st-"] { font-family: 'Inter', system-ui, -apple-system, 'Segoe UI', sans-serif; }
-.stApp { background: radial-gradient(1100px 600px at 12% -8%, #16275a 0%, #0a1128 55%); }
-#MainMenu, footer { visibility: hidden; }
-section[data-testid="stSidebar"] { background: #0c1531; border-right: 1px solid #1d2c5c; }
-section[data-testid="stSidebar"] .stButton > button { width: 100%; }
-.stButton > button { border-radius: 10px; border: 1px solid #2a4088; background: #12214d; color: #e6edf7; }
-.stButton > button:hover { border-color: #3b82f6; color: #ffffff; background: #17306e; }
-.hero { padding: 1.4rem 1.6rem; border-radius: 16px; margin-bottom: .8rem;
-        background: linear-gradient(135deg, #12255a 0%, #1d4ed8 140%); border: 1px solid #2f4fa8; }
-.hero-title { font-size: 2rem; font-weight: 800; letter-spacing: -.02em; color: #fff; }
-.hero-sub { color: #bcd0ff; margin-top: .2rem; }
-.pills { display: flex; flex-wrap: wrap; gap: .5rem; margin: .2rem 0 1rem 0; }
-.pill { padding: .25rem .7rem; border-radius: 999px; background: #111d44; border: 1px solid #263a78;
-        color: #cfe0ff; font-size: .82rem; }
-.pill.ready { border-color: #1f9d6b; color: #7ff0bd; }
-.pill.idle { border-color: #b7791f; color: #f6d28b; }
-.step-card { padding: 1rem 1.1rem; border-radius: 14px; background: #101b40; border: 1px solid #22346e; height: 100%; }
-.step-card b { color: #7fb0ff; }
-[data-testid="stChatMessage"] { background: #101b40; border: 1px solid #22346e; border-radius: 14px; padding: .9rem 1rem; }
-.source-card { padding: .7rem .9rem; margin: .4rem 0; border-radius: 12px; background: #0c1736; border: 1px solid #24397a; }
-.source-head { font-size: .88rem; color: #dbe7ff; }
-.source-id { color: #7fb0ff; font-weight: 700; }
-.chip { font-size: .7rem; padding: .05rem .5rem; border-radius: 999px; border: 1px solid #3b82f6; color: #9cc2ff; margin-left: .3rem; }
-.chip.cited { background: #1d4ed8; color: #fff; border-color: #1d4ed8; }
-.score { color: #8da2d6; font-size: .78rem; margin-left: .4rem; }
-.snippet { white-space: pre-wrap; margin-top: .45rem; font-size: .84rem; color: #b9c8ec;
-           border-left: 3px solid #2f55c4; padding-left: .7rem; }
-.source-card details summary { cursor: pointer; color: #7fb0ff; font-size: .8rem; margin-top: .4rem; }
+.hero { position: relative; overflow: hidden; padding: 1.8rem 2rem; border-radius: 20px; margin-bottom: 1rem;
+        background: linear-gradient(120deg, #fffdfa 0%, #f2eade 100%); border: 1px solid #e3d6c1;
+        box-shadow: 0 12px 30px rgba(54, 57, 42, .07); }
+.hero::after { content: ""; position: absolute; top: -5rem; right: -2rem; width: 16rem; height: 16rem;
+                border: 1px solid rgba(183, 71, 37, .16); border-radius: 50%;
+                box-shadow: 0 0 0 1.2rem rgba(183, 71, 37, .04), 0 0 0 2.4rem rgba(183, 71, 37, .025);
+                pointer-events: none; }
+.hero-kicker { color: #9a4328; font-size: .72rem; font-weight: 700; letter-spacing: .14em;
+               text-transform: uppercase; }
+.hero-title { margin-top: .45rem; color: #1b3c35; font-family: Georgia, serif; font-size: 2.35rem;
+              font-weight: 700; letter-spacing: -.035em; line-height: 1.12; }
+.hero-sub { max-width: 42rem; margin-top: .55rem; color: #52635b; font-size: 1rem; line-height: 1.55; }
+.hero-note { margin-top: 1rem; color: #9a4328; font-size: .84rem; font-weight: 600; }
+.pills { display: flex; flex-wrap: wrap; gap: .55rem; margin: .35rem 0 1.4rem; }
+.pill { display: inline-flex; gap: .35rem; align-items: center; padding: .38rem .8rem; border-radius: 999px;
+        background: #fffdfa; border: 1px solid #e3d6c1; color: #40564d; font-size: .82rem; }
+.pill.ready { background: #e9f1e8; border-color: #c8d9c6; color: #285d46; }
+.pill.idle { background: #fff4e4; border-color: #ecd7b6; color: #80511f; }
+.step-card { height: 100%; padding: 1.15rem 1.2rem; border-radius: 16px; background: #fffdfa;
+             border: 1px solid #e7ded1; box-shadow: 0 6px 18px rgba(54, 57, 42, .04); }
+.step-number { color: #b94725; font-family: Georgia, serif; font-size: .86rem; font-weight: 700; }
+.step-card strong { display: block; margin-top: .45rem; color: #1b3c35; font-size: 1rem; }
+.step-card p { margin: .35rem 0 0; color: #59665f; font-size: .88rem; line-height: 1.5; }
+.source-card { padding: .85rem 1rem; margin: .5rem 0; border-radius: 14px; background: #fffdfa;
+               border: 1px solid #e7ded1; }
+.source-head { color: #334940; font-size: .88rem; }
+.source-id { color: #a44327; font-weight: 700; }
+.chip { padding: .08rem .5rem; border-radius: 999px; border: 1px solid #d6c6ab; color: #755a34;
+        font-size: .7rem; margin-left: .35rem; }
+.chip.cited { background: #e8f0e5; color: #285d46; border-color: #c8d9c6; }
+.score { color: #69756e; font-size: .78rem; margin-left: .45rem; }
+.snippet { white-space: pre-wrap; margin-top: .5rem; padding-left: .75rem; border-left: 3px solid #c57a4c;
+           color: #59665f; font-size: .87rem; line-height: 1.55; }
+.source-card details summary { cursor: pointer; color: #9a4328; font-size: .82rem; margin-top: .45rem; }
 </style>
 """
 
@@ -144,14 +149,14 @@ def sync_documents_with_store(pipeline) -> None:
 # ----------------------------------------------------------------------------
 def render_brand() -> None:
     if config.LOGO_PATH.exists():
-        st.image(str(config.LOGO_PATH), width=72)
+        st.image(str(config.LOGO_PATH), width=60, alt="PDF Intelligence document and chat logo")
     st.markdown(f"### {config.APP_NAME}")
     st.caption(config.APP_TAGLINE)
 
 
 def render_api_key_section() -> None:
     has_key = bool(config.get_api_key())
-    with st.expander("🔑 Gemini API key", expanded=not has_key):
+    with st.expander("Gemini API key", expanded=not has_key, icon=":material/key:"):
         if has_key and not st.session_state.user_api_key:
             st.success("API key loaded from your .env / secrets.")
         st.text_input(
@@ -204,7 +209,7 @@ def process_uploads(uploaded_files, pipeline) -> None:
 
 def render_documents_section(pipeline) -> None:
     ss = st.session_state
-    st.markdown("#### 📤 Upload PDFs")
+    st.subheader("Upload PDFs", icon=":material/upload_file:")
     uploaded = st.file_uploader(
         "Upload one or more PDF files",
         type=["pdf"],
@@ -222,7 +227,7 @@ def render_documents_section(pipeline) -> None:
 
     if ss.documents:
         total_pages = sum(d.num_pages for d in ss.documents.values())
-        st.markdown(f"#### 📚 Documents ({len(ss.documents)} · {total_pages} pages)")
+        st.markdown(f"#### Documents ({len(ss.documents)} · {total_pages} pages)")
         for doc_hash, d in list(ss.documents.items()):
             left, right = st.columns([5, 1])
             left.markdown(
@@ -231,7 +236,7 @@ def render_documents_section(pipeline) -> None:
             )
             if d.empty_pages:
                 left.caption(f"⚠️ {len(d.empty_pages)} page(s) without text")
-            if right.button("🗑️", key=f"rm_{doc_hash}", help="Remove this document"):
+            if right.button("", key=f"rm_{doc_hash}", icon=":material/delete:", help="Remove this document"):
                 try:
                     pipeline.remove_document(doc_hash)
                 except PDFIntelligenceError as exc:
@@ -245,7 +250,7 @@ def render_documents_section(pipeline) -> None:
 
 def render_settings_section() -> None:
     ss = st.session_state
-    with st.expander("⚙️ Settings"):
+    with st.expander("Settings", icon=":material/tune:"):
         st.slider("Chunk size (characters)", 300, 2000, step=100, key="chunk_size")
         max_overlap = ss.chunk_size // 2
         ss.chunk_overlap = min(ss.chunk_overlap, max_overlap)
@@ -259,11 +264,11 @@ def render_settings_section() -> None:
 
 def render_actions_section(pipeline) -> None:
     ss = st.session_state
-    st.markdown("#### 🧰 Actions")
-    if st.button("🧹 Clear chat"):
+    st.subheader("Actions", icon=":material/bolt:")
+    if st.button("Clear chat", icon=":material/refresh:"):
         ss.chat.clear()
         st.rerun()
-    if st.button("🗑️ Remove all documents", disabled=not ss.documents):
+    if st.button("Remove all documents", icon=":material/delete_sweep:", disabled=not ss.documents):
         try:
             pipeline.clear_documents()
         except PDFIntelligenceError as exc:
@@ -281,8 +286,10 @@ def render_actions_section(pipeline) -> None:
 # ----------------------------------------------------------------------------
 def render_hero() -> None:
     st.markdown(
-        f'<div class="hero"><div class="hero-title">📄 {config.APP_NAME}</div>'
-        f'<div class="hero-sub">{config.APP_TAGLINE} · answers grounded in your PDFs, with page-level sources</div></div>',
+        f'<div class="hero"><div class="hero-kicker">Your personal PDF research desk</div>'
+        f'<div class="hero-title">{html.escape(config.APP_NAME)}</div>'
+        f'<div class="hero-sub">{html.escape(config.APP_TAGLINE)} · answers grounded in your PDFs, with page-level sources</div>'
+        f'<div class="hero-note">Read less. Find the exact passage.</div></div>',
         unsafe_allow_html=True,
     )
 
@@ -291,7 +298,7 @@ def render_status_bar() -> None:
     docs = st.session_state.documents
     pages = sum(d.num_pages for d in docs.values())
     chunks = sum(d.chunk_count for d in docs.values())
-    state = '<span class="pill ready">● Ready</span>' if docs else '<span class="pill idle">○ Waiting for documents</span>'
+    state = '<span class="pill ready">● Library ready</span>' if docs else '<span class="pill idle">○ Add your first document</span>'
     st.markdown(
         f'<div class="pills">{state}<span class="pill">📚 {len(docs)} document(s)</span>'
         f'<span class="pill">📄 {pages} page(s)</span><span class="pill">🧩 {chunks} chunk(s)</span></div>',
@@ -374,10 +381,22 @@ def render_welcome(slot) -> str | None:
     has_docs = bool(st.session_state.documents)
     with slot.container():
         c1, c2, c3 = st.columns(3)
-        c1.markdown('<div class="step-card"><b>1 · Upload</b><br>Add one or more PDFs in the sidebar.</div>', unsafe_allow_html=True)
-        c2.markdown('<div class="step-card"><b>2 · Ask</b><br>Ask questions in plain language, including follow-ups.</div>', unsafe_allow_html=True)
-        c3.markdown('<div class="step-card"><b>3 · Verify</b><br>Open the sources to see the exact document and page.</div>', unsafe_allow_html=True)
-        st.markdown("##### 💡 Try asking")
+        c1.markdown(
+            '<div class="step-card"><span class="step-number">01 / COLLECT</span>'
+            '<strong>Bring your library</strong><p>Add one or more PDFs from the sidebar.</p></div>',
+            unsafe_allow_html=True,
+        )
+        c2.markdown(
+            '<div class="step-card"><span class="step-number">02 / EXPLORE</span>'
+            '<strong>Ask naturally</strong><p>Find key details with questions and follow-ups.</p></div>',
+            unsafe_allow_html=True,
+        )
+        c3.markdown(
+            '<div class="step-card"><span class="step-number">03 / VERIFY</span>'
+            '<strong>Trace every answer</strong><p>Open the sources to see the exact page and passage.</p></div>',
+            unsafe_allow_html=True,
+        )
+        st.markdown("##### Try asking")
         cols = st.columns(2)
         for i, q in enumerate(EXAMPLE_QUESTIONS):
             if cols[i % 2].button(q, key=f"example_{i}", disabled=not has_docs):
