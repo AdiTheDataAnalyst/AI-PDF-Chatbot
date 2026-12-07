@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="900" viewBox="0 0 1440 900" role="img" aria-labelledby="title desc">
+  <title id="title">PDF Intelligence welcome screen preview</title>
+  <desc id="desc">Illustrative preview of the PDF Intelligence Streamlit app before uploading a document.</desc>
+  <defs>
+    <linearGradient id="hero" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#fffdfa"/><stop offset="1" stop-color="#f2eade"/></linearGradient>
+    <filter id="shadow" x="-10%" y="-10%" width="120%" height="130%"><feDropShadow dx="0" dy="5" stdDeviation="9" flood-color="#36392a" flood-opacity=".07"/></filter>
+  </defs>
+  <rect width="1440" height="900" fill="#faf8f3"/>
+  <rect width="310" height="900" fill="#f1eee7"/>
+  <line x1="310" y1="0" x2="310" y2="900" stroke="#e1dbcf"/>
+  <rect x="30" y="28" width="48" height="48" rx="13" fill="#1b3c35"/><text x="54" y="61" text-anchor="middle" font-size="27">📄</text>
+  <text x="92" y="48" font-family="Arial,sans-serif" font-size="18" font-weight="700" fill="#1b3c35">PDF Intelligence</text>
+  <text x="92" y="68" font-family="Arial,sans-serif" font-size="11" fill="#69756e">Chat with your documents</text>
+  <rect x="24" y="103" width="262" height="50" rx="10" fill="#fffdfa" stroke="#e3d6c1"/>
+  <text x="42" y="133" font-family="Arial,sans-serif" font-size="14" fill="#40564d">⌄  Gemini API key</text>
+  <text x="24" y="192" font-family="Arial,sans-serif" font-size="15" font-weight="700" fill="#334940">⇧  Upload PDFs</text>
+  <rect x="24" y="210" width="262" height="115" rx="12" fill="#fffdfa" stroke="#d8d0c3" stroke-dasharray="5 5"/>
+  <text x="155" y="255" text-anchor="middle" font-family="Arial,sans-serif" font-size="26" fill="#9a4328">↑</text>
+  <text x="155" y="282" text-anchor="middle" font-family="Arial,sans-serif" font-size="13" fill="#40564d">Drag and drop PDF files here</text>
+  <text x="155" y="303" text-anchor="middle" font-family="Arial,sans-serif" font-size="11" fill="#879087">Limit 200MB per file · PDF</text>
+  <text x="24" y="372" font-family="Arial,sans-serif" font-size="12" fill="#69756e">Up to 10 files. Scanned PDFs are not supported.</text>
+  <rect x="24" y="411" width="262" height="48" rx="10" fill="#f8f5ee"/>
+  <text x="42" y="441" font-family="Arial,sans-serif" font-size="14" fill="#40564d">⚙  Settings</text>
+  <text x="24" y="505" font-family="Arial,sans-serif" font-size="14" font-weight="700" fill="#334940">⚡  Actions</text>
+  <rect x="24" y="522" width="262" height="42" rx="9" fill="#fffdfa" stroke="#e3d6c1"/>
+  <text x="42" y="548" font-family="Arial,sans-serif" font-size="13" fill="#52635b">⟳  Clear chat</text>
+  <text x="360" y="51" font-family="Arial,sans-serif" font-size="12" fill="#8b8b80">PDF Intelligence  ›  Research desk</text>
+  <rect x="360" y="82" width="1040" height="245" rx="20" fill="url(#hero)" stroke="#e3d6c1" filter="url(#shadow)"/>
+  <circle cx="1320" cy="124" r="87" fill="none" stroke="#b74725" stroke-opacity=".12" stroke-width="2"/>
+  <circle cx="1320" cy="124" r="107" fill="none" stroke="#b74725" stroke-opacity=".07" stroke-width="2"/>
+  <text x="405" y="139" font-family="Arial,sans-serif" font-size="12" font-weight="700" letter-spacing="2" fill="#9a4328">YOUR PERSONAL PDF RESEARCH DESK</text>
+  <text x="405" y="197" font-family="Georgia,serif" font-size="43" font-weight="700" fill="#1b3c35">PDF Intelligence</text>
+  <text x="405" y="237" font-family="Arial,sans-serif" font-size="17" fill="#52635b">Chat with your documents · answers grounded in your PDFs,</text>
+  <text x="405" y="262" font-family="Arial,sans-serif" font-size="17" fill="#52635b">with page-level sources.</text>
+  <text x="405" y="300" font-family="Arial,sans-serif" font-size="14" font-weight="700" fill="#9a4328">Read less. Find the exact passage.</text>
+  <rect x="360" y="350" width="205" height="35" rx="18" fill="#fff4e4" stroke="#ecd7b6"/><text x="377" y="373" font-family="Arial,sans-serif" font-size="13" fill="#80511f">○ Add your first document</text>
+  <rect x="577" y="350" width="145" height="35" rx="18" fill="#fffdfa" stroke="#e3d6c1"/><text x="595" y="373" font-family="Arial,sans-serif" font-size="13" fill="#40564d">📚 0 documents</text>
+  <rect x="734" y="350" width="120" height="35" rx="18" fill="#fffdfa" stroke="#e3d6c1"/><text x="752" y="373" font-family="Arial,sans-serif" font-size="13" fill="#40564d">📄 0 pages</text>
+  <rect x="866" y="350" width="135" height="35" rx="18" fill="#fffdfa" stroke="#e3d6c1"/><text x="884" y="373" font-family="Arial,sans-serif" font-size="13" fill="#40564d">🧩 0 chunks</text>
+  <g filter="url(#shadow)">
+    <rect x="360" y="422" width="322" height="140" rx="16" fill="#fffdfa" stroke="#e7ded1"/><rect x="700" y="422" width="322" height="140" rx="16" fill="#fffdfa" stroke="#e7ded1"/><rect x="1040" y="422" width="360" height="140" rx="16" fill="#fffdfa" stroke="#e7ded1"/>
+  </g>
+  <text x="384" y="454" font-family="Arial,sans-serif" font-size="12" font-weight="700" fill="#b94725">01 / COLLECT</text><text x="384" y="486" font-family="Arial,sans-serif" font-size="17" font-weight="700" fill="#1b3c35">Bring your library</text><text x="384" y="514" font-family="Arial,sans-serif" font-size="13" fill="#59665f">Add one or more PDFs</text><text x="384" y="535" font-family="Arial,sans-serif" font-size="13" fill="#59665f">from the sidebar.</text>
+  <text x="724" y="454" font-family="Arial,sans-serif" font-size="12" font-weight="700" fill="#b94725">02 / EXPLORE</text><text x="724" y="486" font-family="Arial,sans-serif" font-size="17" font-weight="700" fill="#1b3c35">Ask naturally</text><text x="724" y="514" font-family="Arial,sans-serif" font-size="13" fill="#59665f">Find key details with questions</text><text x="724" y="535" font-family="Arial,sans-serif" font-size="13" fill="#59665f">and follow-ups.</text>
+  <text x="1064" y="454" font-family="Arial,sans-serif" font-size="12" font-weight="700" fill="#b94725">03 / VERIFY</text><text x="1064" y="486" font-family="Arial,sans-serif" font-size="17" font-weight="700" fill="#1b3c35">Trace every answer</text><text x="1064" y="514" font-family="Arial,sans-serif" font-size="13" fill="#59665f">Open sources to see the exact</text><text x="1064" y="535" font-family="Arial,sans-serif" font-size="13" fill="#59665f">page and passage.</text>
+  <text x="360" y="617" font-family="Arial,sans-serif" font-size="16" font-weight="700" fill="#334940">Try asking</text>
+  <rect x="360" y="637" width="500" height="51" rx="10" fill="#fffdfa" stroke="#e7ded1"/><text x="381" y="668" font-family="Arial,sans-serif" font-size="14" fill="#52635b">Summarize the main points of my documents.</text>
+  <rect x="880" y="637" width="520" height="51" rx="10" fill="#fffdfa" stroke="#e7ded1"/><text x="901" y="668" font-family="Arial,sans-serif" font-size="14" fill="#52635b">What are the key findings or conclusions?</text>
+  <rect x="360" y="701" width="500" height="51" rx="10" fill="#fffdfa" stroke="#e7ded1"/><text x="381" y="732" font-family="Arial,sans-serif" font-size="14" fill="#52635b">List important dates, numbers or deadlines mentioned.</text>
+  <rect x="880" y="701" width="520" height="51" rx="10" fill="#fffdfa" stroke="#e7ded1"/><text x="901" y="732" font-family="Arial,sans-serif" font-size="14" fill="#52635b">Which topics does each document cover?</text>
+  <text x="360" y="812" font-family="Arial,sans-serif" font-size="12" fill="#9a9b91">Illustrative UI preview · generated from the app's documented interface</text>
+</svg>

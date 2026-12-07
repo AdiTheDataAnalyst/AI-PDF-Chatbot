@@ -10,7 +10,7 @@ Built with **Streamlit**, the official **google-genai** SDK (Gemini), **gemini-e
 - Upload one or many PDFs; see names, sizes, page totals and a processing status
 - Validation and friendly handling of empty, corrupted, password-protected and scanned (image-only) PDFs
 - Page-aware text extraction and configurable chunking (size + overlap) that keeps filename and page number
-- Gemini embeddings with the right task types (`RETRIEVAL_DOCUMENT` for storage, `RETRIEVAL_QUERY` for questions), fixed 768-dim vectors, batching, retries with backoff and a cache that avoids duplicate embeddings
+- Gemini embeddings with the right task types (`RETRIEVAL_DOCUMENT` for storage, `RETRIEVAL_QUERY` for questions), fixed 768-dim vectors, batching, retries with backoff and a cache that avoids duplicate embedding calls
 - ChromaDB semantic search with **per-session isolation** and document removal
 - Answers strictly from retrieved context; if nothing relevant exists the app replies
   *"I could not find this information in the uploaded documents."*
@@ -50,6 +50,7 @@ AI-PDF-Chatbot/
 ├── .streamlit/             # dark theme config + secrets example
 ├── assets/logo.png
 ├── sample_documents/       # a sample handbook PDF to try
+├── docs/screenshots/       # illustrative UI previews
 ├── src/
 │   ├── pdf_processor.py    # validation + extraction
 │   ├── text_chunker.py     # chunking with metadata
@@ -58,7 +59,7 @@ AI-PDF-Chatbot/
 │   ├── rag_pipeline.py     # ingestion + retrieval + generation
 │   ├── chat_manager.py     # chat history
 │   └── errors.py           # friendly error classes
-└── tests/                  # 45 offline tests
+└── tests/                  # offline tests
 ```
 
 ## Installation
@@ -120,11 +121,11 @@ or the live Gemini service works. Upload a PDF in the app for the real end-to-en
 
 ## Screenshots
 
-Add your own after running the app (create `docs/screenshots/`):
+These are **illustrative UI previews** generated from the app's interface—not live captures of a running app. The answer and handbook citation shown are sample content.
 
-| Welcome screen | Answer with sources |
+| Welcome screen | Answer with page-level source |
 |---|---|
-| `![Welcome](docs/screenshots/welcome.png)` | `![Answer](docs/screenshots/answer.png)` |
+| ![Illustrative welcome screen preview](docs/screenshots/welcome.svg) | ![Illustrative answer with source preview](docs/screenshots/answer.svg) |
 
 ## Security
 
@@ -160,7 +161,7 @@ Tip for public demos: leave the secret empty and let visitors paste their own ke
 
 | Problem | Fix |
 |---|---|
-| "model was not found" | Gemini model IDs change. Check [ai.google.dev/gemini-api/docs/models](https://ai.google.dev/gemini-api/docs/models) and set `GEMINI_MODEL`. Gemini 2.5 Flash is being retired/redirected, so this project defaults to `gemini-3.8-flash` (checked December 2026). |
+| "model was not found" | Gemini model IDs change. Check [ai.google.dev/gemini-api/docs/models](https://ai.google.dev/gemini-api/docs/models) and set `GEMINI_MODEL`. Gemini 2.5 Flash is being retired, so use a currently supported model. |
 | Quota / rate limit errors | The app retries automatically, then asks you to wait. Free tiers are limited; large PDFs need many embedding calls. |
 | `unsupported version of sqlite3` | Uncomment `pysqlite3-binary` in `requirements.txt` (`app.py` picks it up automatically). |
 | "no extractable text" | The PDF is scanned images. Run OCR (e.g. OCRmyPDF) first. |
